@@ -446,7 +446,7 @@ pygments==2.19.2
     #   rich
 pynacl==1.5.0
     # via paramiko
-pypdf==5.9.0
+pypdf==6.9.2
     # via llama-index-readers-file
 pysocks==1.7.1
     # via urllib3
@@ -481,7 +481,7 @@ regex==2025.7.34
     # via
     #   nltk
     #   tiktoken
-requests==2.32.4
+requests==2.33.0
     # via
     #   beam-client
     #   beta9
