@@ -8,6 +8,6 @@ dependencies = [
     "crewai-tools[mcp]>=0.69.0",
     "mcp>=1.13.1",
     "ollama>=0.5.3",
-    "python-dotenv>=1.1.1",
+    "python-dotenv>=1.2.2",
     "streamlit>=1.49.1",
 ]

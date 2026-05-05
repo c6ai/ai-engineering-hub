@@ -9,7 +9,7 @@ dependencies = [
     "assemblyai>=0.21.0",
     "openai>=1.99.9",
     "pandas>=2.0.0",
-    "python-dotenv>=1.0.0",
+    "python-dotenv>=1.2.1",
 ]
 
 [dependency-groups]

@@ -287,7 +287,7 @@ lmstudio==1.4.1
     # via firecrawl-agent (pyproject.toml)
 loguru==0.7.3
     # via fastembed
-lxml==6.0.0
+lxml==6.1.0
     # via
     #   llama-index-readers-web
     #   lxml-html-clean
@@ -380,7 +380,7 @@ pathspec==0.12.1
     # via black
 pexpect==4.9.0
     # via ipython
-pillow==11.3.0
+pillow==12.2.0
     # via
     #   fastembed
     #   llama-index-core
@@ -456,7 +456,7 @@ python-dateutil==2.9.0.post0
     #   croniter
     #   newspaper3k
     #   pandas
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via
     #   firecrawl-py
     #   llama-cloud-services
