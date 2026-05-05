@@ -12,6 +12,6 @@ dependencies = [
     "llama-index-vector-stores-milvus>=0.8.6",
     "nest-asyncio>=1.6.0",
     "pymilvus>=2.5.14",
-    "python-dotenv>=1.1.1",
+    "python-dotenv>=1.2.2",
     "streamlit>=1.47.0",
 ]
