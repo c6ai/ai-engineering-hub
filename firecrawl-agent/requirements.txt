@@ -331,7 +331,7 @@ networkx==3.5
     # via llama-index-core
 newspaper3k==0.2.8
     # via llama-index-readers-web
-nltk==3.9.1
+nltk==3.9.4
     # via
     #   llama-index
     #   llama-index-core
@@ -380,7 +380,7 @@ pathspec==0.12.1
     # via black
 pexpect==4.9.0
     # via ipython
-pillow==11.3.0
+pillow==12.2.0
     # via
     #   fastembed
     #   llama-index-core
